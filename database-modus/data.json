@@ -1,0 +1,217 @@
+{
+  "company": "Modus AI",
+  "website": "https://www.moduseti.com/",
+  "overview": "Modus AI is a next-generation Enterprise Transformation Platform (ETP) that offers an integrated, AI-driven approach to managing, orchestrating, and sustaining complex business transformations. The company embeds 'Transformation as Usual' (TAU) - a dynamic approach that ensures change is continuous, structured, and seamlessly integrated into business operations.",
+  "mission": "To unite people and process by sustainably democratizing organizational knowledge and wisdom",
+  "vision": "Unlocking the Potential of Those Who Advance the World",
+  "corePhilosophy": "Transformation as Usual (TAU) - making transformation a continuous, embedded business capability rather than a one-time initiative",
+  "platformArchitecture": {
+    "threePillars": [
+      "Enterprise Transformation Platform (ETP)",
+      "Enterprise Transformation Intelligence Dashboards (ETI)",
+      "Enterprise Transformation Efficiency Modellers (ETE)"
+    ],
+    "description": "This breakthrough architecture empowers organizations to design, drive, and sustain transformation at scale—turning change into a continuous, intelligent, and high-performance enterprise capability."
+  },
+  "coreServices": [
+    "AI Consulting and Strategy",
+    "Custom AI Solution Development",
+    "Machine Learning Model Development",
+    "Natural Language Processing Solutions",
+    "Computer Vision Applications",
+    "AI Integration Services",
+    "Data Analytics and Insights",
+    "Enterprise Transformation Consulting",
+    "Digital Transformation Services",
+    "Change Management Solutions"
+  ],
+  "technologyStack": [
+    "Advanced Machine Learning Algorithms",
+    "Deep Learning Frameworks",
+    "Natural Language Processing (NLP)",
+    "Computer Vision and Image Recognition",
+    "Predictive Analytics",
+    "Cloud-based AI Platforms",
+    "Real-time AI Processing",
+    "Generative AI and Large Language Models",
+    "Agentic AI Systems",
+    "AI-powered Dashboards and Intelligence"
+  ],
+  "intelligentBots": {
+    "TAU_AI": {
+      "name": "Transformation As Usual AI Bot",
+      "description": "Central intelligence engine connecting Business-as-Usual with Transformation, enabling organizations to embed change into everyday operations",
+      "purpose": "Establish Transformation as Usual as a core enterprise capability"
+    },
+    "SYMI": {
+      "name": "Strategy Modeller Intelligence Bot",
+      "description": "Intelligent strategy activation engine designed to bridge vision and execution by bringing strategic thinking to life",
+      "focus": "Business Model, Value Chain Modeler"
+    },
+    "TOMI": {
+      "name": "Transformation Operating Model Intelligence Bot",
+      "description": "Next-generation bot providing live intelligence on target operating models",
+      "focus": "Target Process OM, Live Process OM Model workbench"
+    },
+    "POMI": {
+      "name": "Portfolio Management Intelligence Bot",
+      "description": "Next-generation transformation intelligence bot built to drive clarity, precision, and velocity across complex change portfolios",
+      "focus": "Portfolio, Programme, Projects Delivery"
+    },
+    "OCIA": {
+      "name": "Organizational Change Intelligence Assistant",
+      "description": "Embedded assistant managing change initiatives, stakeholder engagement, adoption, and behavior tracking",
+      "focus": "Process, People, Technology, Service, Supplier, Customer Transformations Intelligence"
+    },
+    "HODI": {
+      "name": "Human Organizational Development Intelligence",
+      "description": "Synthesizes cultural insight, human analytics, capability mapping, and engagement in a unified intelligence engine",
+      "focus": "Individual, Team, Leadership Development Intelligence"
+    }
+  },
+  "transformationModules": {
+    "M_ETI": {
+      "name": "Enterprise Transformation Intelligence",
+      "description": "AI-powered insights and predictive analytics for enterprise-wide transformation",
+      "focus": "Enterprise-wide Transformation as Intelligence",
+      "purpose": "Integrates various transformation activities, providing a holistic view and ensuring all initiatives contribute to overall transformation goals"
+    },
+    "M_SMI": {
+      "name": "Strategy Modeler Intelligence",
+      "description": "Transform strategy into execution seamlessly—visualize, plan, and execute your vision in one integrated hub",
+      "focus": "Business Model, Value Chain Modeler",
+      "purpose": "Assists in defining strategic direction, developing business models, and conducting value chain analysis to align strategies with business goals"
+    },
+    "M_OMI": {
+      "name": "Operating Model Intelligence",
+      "description": "Build and manage a live, connected operating model—define, track, and adapt your transformation with precision",
+      "focus": "Target Process OM, Live Process OM Model workbench",
+      "purpose": "Helps design, train and manage the operating model, ensuring it aligns with strategic intent and supports effective operational changes"
+    },
+    "M_PMI": {
+      "name": "Portfolio Management Intelligence",
+      "description": "Map and optimize your entire value chain—identify gaps, unlock opportunities, and align operations with strategy",
+      "focus": "Portfolio, Programme, Projects Delivery",
+      "purpose": "Provides tools for comprehensive portfolio management, from planning to execution, ensuring projects align with strategic priorities and deliver expected outcomes"
+    },
+    "M_OCI": {
+      "name": "Organizational Change Intelligence",
+      "description": "Ensure smooth transitions with a robust change management hub—drive adoption and sustain transformation momentum",
+      "focus": "Process, People, Technology, Service, Supplier, Customer Transformations Intelligence",
+      "purpose": "Manages change initiatives across various dimensions, ensuring smooth transitions and minimal disruption to ongoing operations"
+    },
+    "M_ODI": {
+      "name": "Organizational Development Intelligence",
+      "description": "Design, assess, and evolve your organizational structure—align people, roles, and skills with business objectives",
+      "focus": "Individual, Team, Leadership Development Intelligence",
+      "purpose": "Supports the development of individuals and teams, fostering leadership and enhancing organizational capabilities"
+    }
+  },
+  "transformationFramework": {
+    "fiveStepLifecycle": [
+      "Manage → Align strategy with execution through structured Business Models & Value Chains",
+      "Organize → Establish a clear Operating Model & Transformation Portfolio to drive structured change",
+      "Discover → Unlock insights with Transformation Assets & Change Management for seamless execution",
+      "Unite → Foster collaboration and resilience with Organizational Development & Cross-Functional Engagement",
+      "Share → Sustain continuous transformation through AI-powered intelligence & ongoing improvement"
+    ],
+    "description": "With MODUS, transformation is no longer a one-time initiative—it becomes a living system, empowering businesses to adapt, innovate, and thrive in an evolving landscape"
+  },
+  "industrySolutions": [
+    "Automotive",
+    "Aerospace and Defense",
+    "Agriculture and Poultry",
+    "Building and Housing",
+    "Earth Science",
+    "Education Industries",
+    "Environment and Nature",
+    "Energy and Utility",
+    "Financial Services",
+    "Fishery Industries",
+    "Governmental Services",
+    "Healthcare Industries",
+    "Hospitality Event Management and Leisure Industries",
+    "Household Services Industries",
+    "Industrial Manufacturing",
+    "Infrastructure and Government Services Industries",
+    "International Organizations Industries",
+    "IT Product and Services",
+    "Legal",
+    "Media and Telecom",
+    "Mining Oil and Gas",
+    "Non-Profit and Charity",
+    "Pharmaceutical and Life Sciences",
+    "Politics",
+    "Professional Services",
+    "Real Estate",
+    "Religion",
+    "Retail",
+    "Sports Industries",
+    "Supply Chain",
+    "Social Media",
+    "Society and Well-Being",
+    "Space Science",
+    "Transport and Aviation"
+  ],
+  "targetAudience": {
+    "consultancies": {
+      "description": "Digitalize methodologies and scale consulting practice",
+      "needs": [
+        "Future-proof consultancy practice by transforming it into a digital workbench",
+        "Scale methodologies and deliver excellence seamlessly",
+        "Standardize and digitize consulting processes while enhancing AI collaboration",
+        "Elevate consultancy practice by integrating tools to centralize, manage, and scale transformation strategies for clients"
+      ]
+    },
+    "businessEndClients": {
+      "description": "Connect strategy to execution and align transformation goals",
+      "needs": [
+        "Connect strategy to execution with ease",
+        "Visualize the impact of decisions across entire business model",
+        "Align transformation goals with live, real-time operating model",
+        "Gain clarity, control, and agility in transformation journey",
+        "Unlock the power of a connected business operating model"
+      ]
+    },
+    "consultants": {
+      "description": "Independent professionals or teams",
+      "needs": [
+        "Capture unique methodologies on a dynamic digital platform",
+        "Access predefined value chains to enhance delivery",
+        "Scale consulting expertise with tools that configure and standardize methods",
+        "Empower consulting portfolio with transformation tools ensuring precision, consistency, and repeatability"
+      ]
+    },
+    "systemIntegrators": {
+      "description": "Technology partners",
+      "needs": [
+        "Centralize solution methodologies by industry",
+        "Deliver customized transformation practices for clients",
+        "Seamlessly integrate IT systems with business processes",
+        "Create a holistic, transformation-ready ecosystem",
+        "Unlock synergy between IT architecture and operating models"
+      ]
+    }
+  },
+  "keyCapabilities": [
+    "End-to-end transformation visibility and control",
+    "Real-time transformation insights and metrics",
+    "Role-specific transformation dashboards",
+    "AI-powered scenario simulation and optimization",
+    "Live operating models for real-time tracking",
+    "Centralized transformation portfolio management",
+    "Integrated change management and adoption tracking",
+    "Strategic alignment from boardroom to frontline",
+    "Continuous improvement and governance",
+    "Scalable AI adoption across industries"
+  ],
+  "benefits": [
+    "End-to-end transformation visibility: Connects strategy through execution covering all organizational layers",
+    "Increased agility: Helps organizations quickly adapt to external disruptions and market dynamics",
+    "Efficiency gains: Streamlines workflows and automates routine and complex transformation tasks",
+    "Data-driven decision-making: Real-time insights and predictive analytics for strategic and operational decisions",
+    "Human-centric change: Focuses on people adoption, culture, and leadership development to sustain change",
+    "Scalable across industries: Tailors solutions to sector-specific needs, accelerating AI adoption and value realization"
+  ],
+  "futureVision": "Modus AI is advancing toward becoming the Enterprise GPS for Transformation—a fully autonomous, AI-driven intelligence fabric that continuously guides organizations through ongoing evolution in an uncertain world. The focus is on agentic AI capabilities that simulate scenarios and autonomously adjust roadmaps, enhanced AI governance ensuring ethics, explainability, and auditability in transformation decision-making, and scaling adoption across industries with tailored AI modules addressing unique sector challenges."
+}
